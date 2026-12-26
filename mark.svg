@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96"><g fill="#f5f6f5"><path d="M39 1 32 20l5 48 3 6 3-6 5-48-7-19v50h-2zM24 63l16 5 16-5-3 7H27zm13 10h6v11l-3 6-3-6z"/><path id="branch" d="M36 83 14 66l1-8L4 42l7 3-7-20 12 12L12 13l10 15 1-10 7 27-10-10 4 14-9-4 10 14-2-6 10 10-12-3 2 6 12 10z"/><use href="#branch" transform="translate(80) scale(-1 1)"/></g></svg>
